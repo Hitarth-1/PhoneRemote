@@ -18,7 +18,7 @@ Minimal monochrome (Nothing-inspired black & white) Android Bluetooth HID remote
 
 **Latest Version: v1.0.0**
 
-[⬇️ Download PhoneRemote APK](./PhoneRemote.apk)
+[⬇️ Download PhoneRemote APK](https://github.com/Hitarth-1/PhoneRemote/raw/refs/heads/main/PhoneRemote-v1.0.apk)
 
 ### Installation
 1. Download the APK.
