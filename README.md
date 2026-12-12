@@ -13,3 +13,15 @@ Minimal monochrome (Nothing-inspired black & white) Android Bluetooth HID remote
    - Tap **Make Discoverable** and add the phone from your PC's Bluetooth settings.
 3. If the phone and PC were already paired before installing/opening Phone Remote, unpair/forget the device on **both** the phone and PC, then pair again while Phone Remote is open so the PC discovers the HID service.
 4. Once paired, the app keeps the connection alive via a foreground service (`HidService`) and can auto-connect to your favourite or last-used PC.
+
+## 📱 Download PhoneRemote
+
+**Latest Version: v1.0.0**
+
+[⬇️ Download PhoneRemote APK](./PhoneRemote.apk)
+
+### Installation
+1. Download the APK.
+2. Open the downloaded file on your Android device.
+3. Allow installation from this source if Android asks.
+4. Install and enjoy PhoneRemote!
